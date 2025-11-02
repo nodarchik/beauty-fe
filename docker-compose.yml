@@ -1,0 +1,40 @@
+version: '3.8'
+
+services:
+  # Frontend - Next.js Application
+  frontend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: beauty-salon-frontend
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=production
+      - NEXT_PUBLIC_API_URL=http://backend:8080/api
+      - NEXT_PUBLIC_DEFAULT_TENANT_ID=default-salon
+    depends_on:
+      - backend
+    networks:
+      - beauty-salon-network
+    restart: unless-stopped
+
+  # Backend - Golang Gin (Placeholder for future implementation)
+  backend:
+    image: golang:1.21-alpine
+    container_name: beauty-salon-backend
+    working_dir: /app
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./backend:/app
+    command: sh -c "echo 'Backend placeholder - implement Golang Gin server here' && sleep infinity"
+    networks:
+      - beauty-salon-network
+    restart: unless-stopped
+
+networks:
+  beauty-salon-network:
+    driver: bridge
+
+

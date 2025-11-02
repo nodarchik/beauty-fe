@@ -1,0 +1,130 @@
+{
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "staff": "Staff",
+    "gallery": "Gallery",
+    "testimonials": "Testimonials",
+    "contact": "Contact",
+    "bookNow": "Book Now"
+  },
+  "hero": {
+    "title": "Transform Your Beauty",
+    "subtitle": "Experience luxury beauty services in a relaxing atmosphere",
+    "cta": "Book Appointment",
+    "scrollDown": "Scroll to explore"
+  },
+  "services": {
+    "title": "Our Services",
+    "subtitle": "Discover our range of professional beauty treatments",
+    "bookService": "Book Now",
+    "duration": "Duration",
+    "price": "Price",
+    "minutes": "min"
+  },
+  "staff": {
+    "title": "Meet Our Team",
+    "subtitle": "Experienced professionals dedicated to your beauty",
+    "experience": "years of experience",
+    "specialization": "Specialization"
+  },
+  "gallery": {
+    "title": "Our Work",
+    "subtitle": "Browse through our portfolio of transformations",
+    "all": "All",
+    "haircuts": "Haircuts",
+    "nails": "Nails",
+    "makeup": "Makeup",
+    "skincare": "Skincare"
+  },
+  "testimonials": {
+    "title": "What Our Clients Say",
+    "subtitle": "Real experiences from our valued customers"
+  },
+  "contact": {
+    "title": "Get In Touch",
+    "subtitle": "Visit us or reach out for inquiries",
+    "address": "Address",
+    "phone": "Phone",
+    "email": "Email",
+    "hours": "Business Hours",
+    "monday": "Monday",
+    "tuesday": "Tuesday",
+    "wednesday": "Wednesday",
+    "thursday": "Thursday",
+    "friday": "Friday",
+    "saturday": "Saturday",
+    "sunday": "Sunday",
+    "closed": "Closed",
+    "form": {
+      "name": "Your Name",
+      "email": "Your Email",
+      "phone": "Phone Number",
+      "message": "Message",
+      "send": "Send Message",
+      "sending": "Sending...",
+      "success": "Message sent successfully!",
+      "error": "Failed to send message. Please try again."
+    }
+  },
+  "booking": {
+    "title": "Book Your Appointment",
+    "steps": {
+      "service": "Select Service",
+      "staff": "Choose Specialist",
+      "datetime": "Pick Date & Time",
+      "details": "Your Details"
+    },
+    "selectService": "Choose a service",
+    "selectStaff": "Choose your preferred specialist",
+    "anyStaff": "Any Available Specialist",
+    "selectDate": "Select date",
+    "selectTime": "Select time",
+    "availableSlots": "Available time slots",
+    "noSlots": "No available slots for this date",
+    "minutes": "min",
+    "form": {
+      "firstName": "First Name",
+      "lastName": "Last Name",
+      "email": "Email",
+      "phone": "Phone Number",
+      "notes": "Additional Notes (Optional)",
+      "submit": "Confirm Booking",
+      "submitting": "Processing..."
+    },
+    "summary": {
+      "title": "Booking Summary",
+      "service": "Service",
+      "staff": "Specialist",
+      "date": "Date",
+      "time": "Time",
+      "duration": "Duration",
+      "price": "Price"
+    },
+    "success": {
+      "title": "Booking Confirmed!",
+      "message": "Your appointment has been successfully booked. We've sent a confirmation to your email.",
+      "backHome": "Back to Home"
+    },
+    "error": {
+      "title": "Booking Failed",
+      "message": "We couldn't process your booking. Please try again.",
+      "retry": "Try Again"
+    },
+    "next": "Next",
+    "back": "Back"
+  },
+  "footer": {
+    "description": "Your trusted beauty salon for all your beauty needs",
+    "quickLinks": "Quick Links",
+    "followUs": "Follow Us",
+    "rights": "All rights reserved"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "tryAgain": "Try Again",
+    "close": "Close"
+  }
+}
+
